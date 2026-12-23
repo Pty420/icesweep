@@ -58,8 +58,6 @@ nix build .#            # 或 nix-build default.nix
 nix run .
 ```
 
-若本目录中的文件还没有加入 git，flake 源不会包含未跟踪文件，此时请使用 `nix-build default.nix`，或先 `git add` 后再执行 `nix build .#`。
-
 作为 NixOS 模块 / flake 使用时可通过 overlay 或直接引用包：
 
 ```nix
