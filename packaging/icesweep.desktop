@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=icesweep
+Name[zh_CN]=扫雷
+GenericName=Minesweeper
+GenericName[zh_CN]=扫雷
+Comment=Windows 7 style Minesweeper built with Rust and iced
+Comment[zh_CN]=使用 Rust 与 iced 构建的 Windows 7 风格扫雷游戏
+Exec=icesweep
+Icon=icesweep
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=game;minesweeper;mines;扫雷;
+StartupWMClass=icesweep
